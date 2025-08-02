@@ -1,0 +1,27 @@
+{
+  "name": "rydbie-inactive-agent",
+  "version": "1.0.0",
+  "description": "AI agent that automatically follows up with inactive Rydbie students",
+  "main": "backend/cron.js",
+  "scripts": {
+    "start": "node backend/cron.js",
+    "dev": "nodemon backend/cron.js",
+    "test": "node test-setup.js",
+    "test-setup": "node test-setup.js",
+    "setup-db": "node setup-database.js"
+  },
+  "keywords": ["ai", "agent", "follow-up", "students", "automation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^6.3.0",
+    "node-cron": "^3.0.3",
+    "openai": "^4.20.1",
+    "twilio": "^4.19.0",
+    "@sendgrid/mail": "^8.0.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
